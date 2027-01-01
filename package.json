@@ -79,7 +79,7 @@
     "@vscode/vsce": "^3.7.1",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxlint-tsgolint": "^7.1.2000",
     "typescript": "^7.0.2"
   }
 }
